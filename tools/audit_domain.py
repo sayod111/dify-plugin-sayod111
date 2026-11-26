@@ -7,7 +7,7 @@ def run_audit(domain: str, mode: str = "shopify", api_key: str = "") -> dict:
     if api_key:
         headers["Authorization"] = f"Bearer {api_key.strip()}"
     resp = requests.post(
-        "https://sayod111-radar-api.sayodyalawi.workers.dev/v1/public/live-audit",
+        "https://api.sayod111.com/v1/public/live-audit",
         json={"cached_only": True, "domain": domain.strip(), "mode": mode.strip().lower()},
         headers=headers,
         timeout=25,

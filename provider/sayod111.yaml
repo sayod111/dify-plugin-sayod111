@@ -13,7 +13,7 @@ credentials_for_provider:
     label:
       en_US: Sayod 111 API Key (optional for public search)
     help:
-      en_US: Get a Pro dp_live_... key at https://sayod111-radar.pages.dev/#pricing
+      en_US: Get a Pro dp_live_... key at https://sayod111.com/#pricing
 tools:
   - tools/audit_domain.yaml
 

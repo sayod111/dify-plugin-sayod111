@@ -10,7 +10,7 @@ class Sayod111Provider(ToolProvider):
         if not key:
             return
         resp = requests.get(
-            "https://sayod111-radar-api.sayodyalawi.workers.dev/v1/me",
+            "https://api.sayod111.com/v1/me",
             headers={"Authorization": f"Bearer {key}", "Accept": "application/json"},
             timeout=15,
         )
