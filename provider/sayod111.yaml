@@ -4,7 +4,7 @@ identity:
   label:
     en_US: Sayod 111 Radar
   description:
-    en_US: Commercial B2B telemetry and federal buying-signal APIs.
+    en_US: Cached company records from the SAYOD 111 API.
   icon: icon.svg
 credentials_for_provider:
   api_key:
@@ -13,7 +13,7 @@ credentials_for_provider:
     label:
       en_US: Sayod 111 API Key (optional for public search)
     help:
-      en_US: Get a Pro dp_live_... key at https://sayod111.com/#pricing
+      en_US: Leave empty for public lookups. Enter an existing direct SAYOD 111 API key only if issued for your plan.
 tools:
   - tools/audit_domain.yaml
 

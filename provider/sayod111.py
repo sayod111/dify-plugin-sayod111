@@ -13,6 +13,7 @@ class Sayod111Provider(ToolProvider):
             "https://api.sayod111.com/v1/me",
             headers={"Authorization": f"Bearer {key}", "Accept": "application/json"},
             timeout=15,
+            allow_redirects=False,
         )
         if resp.status_code != 200:
-            raise ToolProviderCredentialValidationError("Invalid Sayod 111 API key (dp_live_...).")
+            raise ToolProviderCredentialValidationError("Credential check failed (HTTP %s)." % resp.status_code)

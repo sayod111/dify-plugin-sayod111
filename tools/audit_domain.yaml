@@ -2,11 +2,11 @@ identity:
   name: audit_domain
   author: sayod111
   label:
-    en_US: Audit B2B Domain Live
+    en_US: Get Cached Domain Record
 description:
   human:
-    en_US: Run a live Shopify/Klaviyo, SaaS Trust Center, or DMARC audit via Sayod 111 Edge API.
-  llm: Audits a business domain for Shopify ad pixels and Klaviyo retention, SaaS Trust Center portals, or DMARC policy enforcement with Tri-State Null Integrity.
+    en_US: Retrieve an existing company record for an authorized business domain.
+  llm: Returns a previously indexed company record. A cache miss means there is no record available for the requested domain and mode.
 parameters:
   - name: domain
     type: string
@@ -14,7 +14,7 @@ parameters:
     label:
       en_US: Domain
     human_description:
-      en_US: Target domain such as coros.com or resend.com
+      en_US: Business hostname, for example coros.com
     llm_description: Business domain to audit without https://
     form: llm
   - name: mode

@@ -1,11 +1,11 @@
-version: 0.0.1
+version: 0.0.2
 type: plugin
 author: sayod111
 name: sayod111_radar
 label:
   en_US: Sayod 111 B2B Signal Radar
 description:
-  en_US: Live Shopify/Klaviyo, SaaS Trust Center/DMARC, SEC Form ADV RIA, Biotech/FDA, and SEC Form D APIs with Tri-State Null Integrity.
+  en_US: Look up previously indexed company signals by domain and return their source and observation time.
 icon: icon.svg
 resource:
   memory: 134217728
@@ -26,3 +26,4 @@ meta:
     entrypoint: main
 privacy: PRIVACY.md
 repo: https://github.com/sayod111/dify-plugin-sayod111
+created_at: 2026-11-26T09:05:17+03:00
